@@ -333,7 +333,7 @@
 - Filtering,
 - Shared Packages,
 - Environment Variables,
-- `tubro.jsonc`,
+- `turbo.jsonc`,
 - Turborepo CLI Reference,
 - CI/CD with Turborepo.
 

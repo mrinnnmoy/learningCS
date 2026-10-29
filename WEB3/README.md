@@ -5,7 +5,7 @@
 - What is WEB3 & how it differs from WEB2,
 - The Blockchain Landscape,
 - Anatomy of a WEB3 developer's Toolchain,
-- How this Course is structures & How to use each week's README,
+- How this Course is structured & How to use each week's README,
 - Reading fast-moving documentation & pinning versions,
 - Block Explorers, Networks & Faucets.
 
@@ -89,7 +89,7 @@
 - Proof of History,
 - Tower BFT,
 - Validators, The Leader schedule & Clusters,
-- Guld Stream & Turbine,
+- Gulf Stream & Turbine,
 - Cloudbreak,
 - Transaction fees, Rent & Compute units.
 
@@ -202,7 +202,7 @@
 - Common Solana vulnerabilities,
 - Missing signer checks,
 - Missing owner checks,
-- Account substitution atacks,
+- Account substitution attacks,
 - PDA seed collisions,
 - Integer overflow/underflow,
 - Re-initialization checks,
@@ -242,7 +242,7 @@
 - Funding rates,
 - Leverage & Liquidation mechanics,
 - Order books vs AMMs on-chain,
-- Swap fees & LP fees accural,
+- Swap fees & LP fees accrual,
 - LP shares as an Accounting mechanism,
 - Mark price vs Index price & Funding settlement mechanics,
 - Liquidation engines & Insurance funds.
@@ -282,14 +282,14 @@
 - Native staking vs Liquid staking,
 - How LSTs work,
 - Validator delegation strategies,
-- Exchange rate mechaincs,
+- Exchange rate mechanics,
 - Unstaking & Cooldown periods,
 - LST use in DeFi,
 - Risks of Liquid staking,
 - Popular LST protocols overview,
 - Native Solana staking mechanics,
 - Stake pool Architecture,
-- Reward compounding & Exchange-rate growth Mechanics,
+- Reward compounding & Exchange-rate growth mechanics,
 - Instant unstake via a secondary Liquidity pool.
 
 ## [Week 26](./Week-26/README.md) : Intro to Ethereum & EVM.
@@ -316,7 +316,7 @@
 - Constructors,
 - Events & Logging,
 - Mapping & Arrays,
-- Structus & Enums,
+- Structs & Enums,
 - `msg.sender`, `msg.value`, `msg.data`,
 - Error Handling,
 - Inheritance basics,
@@ -430,7 +430,7 @@
 - Deploying subgraphs,
 - Querying subgraphs from a frontend,
 - The Graph's hosted service vs The decentralized network,
-- Subgraphs vs A custom indexer vs A live listener.
+- Subgraphs vs a custom indexer vs a live listener.
 
 ## [Week 36](./Week-36/README.md) : Bridges (How They Work).
 
@@ -518,12 +518,12 @@
 - Quorum & Governance attack vectors,
 - Full lifecycle of one real governance proposal.
 
-## [Week 43](./Week-43/README.md) : Layer 2's & Rollups.
+## [Week 43](./Week-43/README.md) : Layer 2s & Rollups.
 
 - The scalability trilemma (Why L2s exist),
-- Optimistic rollup mechanics(Arbitrum, Optimism),
+- Optimistic rollup mechanics (Arbitrum, Optimism),
 - Fraud proofs & Challenge periods,
-- ZK rollup mechanics(zkSync, Starknet, Polygon zkEVM),
+- ZK rollup mechanics (zkSync, Starknet, Polygon zkEVM),
 - Validity proofs vs Fraud proofs,
 - Sequencers & Centralization trade-offs,
 - Data availability (calldata vs blobs, EIP-4844),
@@ -600,7 +600,7 @@
 
 - Property-based / invariant testing (Foundry invariants),
 - Fuzzing strategies beyond basic fuzzing,
-- Formal verification tools overview (Certora, Halmy),
+- Formal verification tools overview (Certora, Halmos),
 - Symbolic execution basics,
 - Writing testable contract specifications,
 - Differential testing between implementations,
@@ -626,5 +626,5 @@
 - Bitcoin L2s overview (Lightning, Stacks, Rootstock),
 - App-specific chains vs General-purpose chains,
 - When to choose a non-EVM/non-Solana stack,
-- The Full landscape comparison,
+- The full landscape comparison,
 - Closing the loop.
